@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/ranoidea-caerulea> a eco:HerpetofaunaSpecimen ;
+    dct:title "Australian green tree frog" ;
+    dwc:scientificName "Ranoidea caerulea" ;
+    dwc:vernacularName "Australian green tree frog" ;
+    dwc:order "Anura" ;
+    dwc:family "Pelodryadidae" ;
+    eco:bodyPlan "frog" ;
+    eco:bodyLengthM "0.1"^^xsd:decimal ;
+    eco:adultMassKg "0.045"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.02"^^xsd:decimal ;
+    eco:safeDistanceM "6.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ranoidea-caerulea#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ranoidea-caerulea#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ranoidea-caerulea#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/ranoidea-caerulea#socket_inspect> .
