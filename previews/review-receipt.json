@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 203584,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ranoidea-caerulea\\dist\\ranoidea-caerulea.10d",
+    "path": "\\/?/<workspace>/eco-intent\\ranoidea-caerulea/dist\\ranoidea-caerulea.10d",
     "sha256": "3f7d0ca1ba9af658fa9a3b011c6c93eda1d9a6d562295cac72414cee3962dbf8"
   },
   "textures": {

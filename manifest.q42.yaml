@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/ranoidea-caerulea"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/ranoidea-caerulea"
 "@type": "HypermediaAssetManifest"
 name: "ranoidea-caerulea"
 slug: "ranoidea-caerulea"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:f6da2956d427399621416e3f8bb604185ad456de953b0a835425bfa0d669eb25"
   pre_upgrade_sha256: "f6da2956d427399621416e3f8bb604185ad456de953b0a835425bfa0d669eb25"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0376, 0.0, -0.0301]
+  aabb_max_m: [0.0376, 0.0697, 0.1034]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

@@ -3,7 +3,7 @@
   "name": "ranoidea-caerulea",
   "domain": "biosphere",
   "work_packet": "TW-24",
-  "entity_iri": "https://ecopunk.org/entity/taxa/ranoidea-caerulea",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/ranoidea-caerulea",
   "entry_source": "source/ranoidea-caerulea.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
