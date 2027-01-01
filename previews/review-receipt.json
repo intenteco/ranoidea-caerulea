@@ -19,7 +19,7 @@
       0.0348300002515316,
       0.036639999598264694
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 16,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 13320,
     "vertex_count": 6734,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 203584,
-    "path": "\\/?/<workspace>/eco-intent\\ranoidea-caerulea/dist\\ranoidea-caerulea.10d",
-    "sha256": "3f7d0ca1ba9af658fa9a3b011c6c93eda1d9a6d562295cac72414cee3962dbf8"
+    "bytes": 1964992,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\ranoidea-caerulea\\subd\\export\\ranoidea-caerulea-pbr.10d",
+    "sha256": "439bff6797d842426a18dfc0d646fce90e5454e9af94a9c8de85134b39206f1a"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 169769,
+      "bytes": 4973235,
       "camera_distance_applied": 0.23752346634864807,
       "camera_distance_requested": 0.23752346634864807,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "7c19b60b421eb7cce562219e9037d07d6525a7fba175d6dfe3129c1bdf8a95f4",
+      "sha256": "f1e50ebef590d5adef1f1cf865d6def2421bb2c991f4f03c4fc38c0be66a04d6",
       "width": 2048
     },
     {
-      "bytes": 203223,
+      "bytes": 4893437,
       "camera_distance_applied": 0.23752346634864807,
       "camera_distance_requested": 0.23752346634864807,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "40f7011f1080faf6d072778a45287e429093a79b9c4d63d7e6a6619bab63fdfd",
+      "sha256": "e07d10210ea1e779a8be9675ec4e8d17b38ff2418948dbdefe385c649eead658",
       "width": 2048
     },
     {
-      "bytes": 183059,
+      "bytes": 4868405,
       "camera_distance_applied": 0.23752346634864807,
       "camera_distance_requested": 0.23752346634864807,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "95e571a1c6f105cf3f8e3d40d845309ad4d634100298bdf1d749f1867c8d27ff",
+      "sha256": "ddedb1c564baa7d638192aa6269c984f375930ef29e6212e8d9310efaf9e9dac",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-24",
-  "slug": "ranoidea-caerulea",
-  "inspected_by_generator": false
+  ]
 }
