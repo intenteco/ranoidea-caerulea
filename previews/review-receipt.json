@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1383296,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ranoidea-caerulea\\dist\\ranoidea-caerulea-pbr.10d",
+    "path": "ranoidea-caerulea/dist/ranoidea-caerulea-pbr.10d",
     "sha256": "7a3338e65efb7eea77074243f5ee425877629c98f2d5537eb5e202bfc3dae5d8"
   },
   "textures": {
     "asset_key": "outputs/ranoidea-caerulea-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\ranoidea-caerulea\\dist\\ranoidea-caerulea.hmc",
+    "hmc_path": "ranoidea-caerulea/dist/ranoidea-caerulea.hmc",
     "hmc_sha256": "f739977faf263c8fcfde9c0910abf9ff20f7b4c7e9e78023205c1ddae8588a52",
     "requested": 2,
     "resident": 2
